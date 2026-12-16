@@ -22,7 +22,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400..600&amp;family=Newsreader:opsz,wght@6..72,400..500&amp;display=swap">
-  <link rel="stylesheet" href="styles.css?v=60fa5e56">
+  <link rel="stylesheet" href="styles.css?v=dd297d08">
   <script defer src="main.js?v=33379607"></script>
 </head>
 <body>
@@ -117,36 +117,114 @@
 
     <section id="work" aria-labelledby="work-heading">
       <h2 id="work-heading"><span class="en">Experience</span><span class="zh">工作经历</span></h2>
-      <ul class="history">
+      <ol class="career" role="list">
         <li>
-          <h3>OpenAI</h3>
-          <p class="en">Worked on ChatGPT file retrieval and post-training systems before joining the Training Runtime team.</p>
-          <p class="zh">参与开发 ChatGPT 文件检索和后训练系统，随后加入训练运行时团队。</p>
-          <span class="dates">2024 – <span class="en">Present</span><span class="zh">至今</span></span>
+          <div class="employer">
+            <h3>OpenAI</h3>
+            <span class="en">San Francisco</span><span class="zh">旧金山</span>
+          </div>
+          <ol class="roles" role="list">
+            <li>
+              <h4><span class="en">Training Runtime</span><span class="zh">训练运行时</span></h4>
+              <span class="period"><span class="en">Sep 2025 – Present</span><span class="zh">2025.09 – 至今</span></span>
+              <p class="en">Built runtimes for pretraining and asynchronous RL.</p>
+              <p class="zh">为预训练和异步强化学习开发训练运行时。</p>
+            </li>
+            <li>
+              <h4><span class="en">Post-Training Systems</span><span class="zh">后训练系统</span></h4>
+              <span class="period"><span class="en">Mar – Jun 2025</span><span class="zh">2025.03 – 06</span></span>
+              <p class="en">Worked on synthetic data generation and inference throughput.</p>
+              <p class="zh">参与训练数据合成，优化推理吞吐量。</p>
+            </li>
+            <li>
+              <h4><span class="en">Online Data</span><span class="zh">在线数据</span></h4>
+              <span class="period"><span class="en">Jun 2024 – Sep 2025</span><span class="zh">2024.06 – 2025.09</span></span>
+              <p class="en">Built file retrieval for ChatGPT using Rockset’s hybrid search.</p>
+              <p class="zh">用 Rockset 混合搜索实现 ChatGPT 文件检索。</p>
+            </li>
+          </ol>
         </li>
         <li>
-          <h3>Rockset</h3>
-          <p class="en">Led the query optimizer team and built a cost-based SQL optimizer.</p>
-          <p class="zh">带领查询优化器团队，开发基于代价的 SQL 优化器。</p>
-          <span class="dates">2021 – 2024</span>
+          <div class="employer">
+            <h3>Rockset</h3>
+            <span class="en">San Mateo</span><span class="zh">圣马特奥</span>
+          </div>
+          <ol class="roles" role="list">
+            <li>
+              <h4><span class="en">Staff Engineer &amp; Tech Lead</span><span class="zh">Staff 工程师兼技术负责人</span></h4>
+              <span class="period"><span class="en">May 2023 – May 2024</span><span class="zh">2023.05 – 2024.05</span></span>
+              <p class="en">Led the query optimizer team and sped up searches and joins.</p>
+              <p class="zh">带领查询优化器团队，提升搜索和表连接性能。</p>
+            </li>
+            <li>
+              <h4><span class="en">Senior Software Engineer</span><span class="zh">高级软件工程师</span></h4>
+              <span class="period"><span class="en">Jun 2022 – Apr 2023</span><span class="zh">2022.06 – 2023.04</span></span>
+              <p class="en">Tuned search performance and benchmarked against Elasticsearch.</p>
+              <p class="zh">优化搜索查询，对比测试 Rockset 和 Elasticsearch 的性能。</p>
+            </li>
+            <li>
+              <h4><span class="en">Software Engineer</span><span class="zh">软件工程师</span></h4>
+              <span class="period"><span class="en">Jun 2021 – May 2022</span><span class="zh">2021.06 – 2022.05</span></span>
+              <p class="en">Built Rockset’s cost-based SQL optimizer.</p>
+              <p class="zh">开发 Rockset 基于代价的 SQL 优化器。</p>
+            </li>
+          </ol>
         </li>
         <li>
-          <h3>Facebook</h3>
-          <p class="en">Worked on <a href="https://engineering.fb.com/2021/08/06/core-infra/zippydb/">ZippyDB</a> backup and recovery, then on messaging infrastructure.</p>
-          <p class="zh">先后负责 <a href="https://engineering.fb.com/2021/08/06/core-infra/zippydb/">ZippyDB</a> 的备份与恢复、消息系统基础设施。</p>
-          <span class="dates">2018 – 2021</span>
+          <div class="employer">
+            <h3>Facebook</h3>
+            <span class="en">Menlo Park</span><span class="zh">门洛帕克</span>
+          </div>
+          <ol class="roles" role="list">
+            <li>
+              <h4><span class="en">Messaging Infrastructure</span><span class="zh">消息基础设施</span></h4>
+              <span class="period"><span class="en">Jul 2020 – May 2021</span><span class="zh">2020.07 – 2021.05</span></span>
+              <p class="en">Built real-time database sync for messaging clients.</p>
+              <p class="zh">为消息客户端开发数据库实时同步功能。</p>
+            </li>
+            <li>
+              <h4><a href="https://engineering.fb.com/2021/08/06/core-infra/zippydb/">ZippyDB</a></h4>
+              <span class="period"><span class="en">Jan 2019 – Jun 2020</span><span class="zh">2019.01 – 2020.06</span></span>
+              <p class="en">Built backup and recovery for a distributed key-value store.</p>
+              <p class="zh">为 Facebook 的分布式键值存储系统开发备份与恢复功能。</p>
+            </li>
+            <li>
+              <h4><span class="en">Verifiable Log</span><span class="zh">可验证日志</span></h4>
+              <span class="period"><span class="en">May – Aug 2018</span><span class="zh">2018.05 – 08</span></span>
+              <p class="en">Implemented a Merkle tree log and a C++ library for Certificate Transparency.</p>
+              <p class="zh">用 Merkle 树构建可验证日志，并开发证书透明度协议的 C++ 库。</p>
+            </li>
+          </ol>
         </li>
         <li>
-          <h3>Intel</h3>
-          <p class="en">Worked on GPU virtualization in the Linux kernel.</p>
-          <p class="zh">在 Linux 内核中开发 GPU 虚拟化功能。</p>
-          <span class="dates">2016</span>
+          <div class="employer">
+            <h3>Intel</h3>
+            <span class="en">Shanghai</span><span class="zh">上海</span>
+          </div>
+          <ol class="roles" role="list">
+            <li>
+              <h4><span class="en">GPU Virtualization</span><span class="zh">GPU 虚拟化</span></h4>
+              <span class="period"><span class="en">Jul – Nov 2016</span><span class="zh">2016.07 – 11</span></span>
+              <p class="en">Enabled GPU sharing across virtual machines in the Linux kernel.</p>
+              <p class="zh">在 Linux 内核中实现多台虚拟机共享一块 GPU。</p>
+            </li>
+          </ol>
+        </li>
+      </ol>
+    </section>
+
+    <section id="education" aria-labelledby="education-heading">
+      <h2 id="education-heading"><span class="en">Education</span><span class="zh">教育背景</span></h2>
+      <ul class="degrees" role="list">
+        <li>
+          <h3><span class="en">Carnegie Mellon University</span><span class="zh">卡内基梅隆大学</span></h3>
+          <p><span class="en">M.S. in Computer Systems</span><span class="zh">计算机系统硕士</span></p>
+        </li>
+        <li>
+          <h3><span class="en">Shanghai Jiao Tong University</span><span class="zh">上海交通大学</span></h3>
+          <p><span class="en">B.S. in Computer Science</span><span class="zh">计算机科学学士</span></p>
         </li>
       </ul>
-      <p class="education">
-        <span class="en">I studied computer systems at Carnegie Mellon and computer science at Shanghai Jiao Tong University.</span>
-        <span class="zh">我在上海交通大学读计算机科学本科，在卡内基梅隆大学读计算机系统硕士。</span>
-      </p>
     </section>
   </main>
 
